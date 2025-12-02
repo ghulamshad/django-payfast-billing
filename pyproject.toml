@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-payfast-billing"
+version = "1.0.0"
+description = "Django payment gateway integration for PayFast Billing API - allows customers to pay via Pakistani banks/1Bill"
+authors = [
+    {name = "ZEESHAD Private Limited", email = "support@zeeshad.com"}
+]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Framework :: Django",
+    "Framework :: Django :: 3.2",
+    "Framework :: Django :: 4.0",
+    "Framework :: Django :: 4.1",
+    "Framework :: Django :: 4.2",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+project-urls = {
+    "Homepage" = "https://zeeshad.com",
+    "Repository" = "https://github.com/ghulamshad/django-payfast-billing",
+    "Issues" = "https://github.com/ghulamshad/django-payfast-billing/issues",
+}
+
+[tool.setuptools]
+packages = ["payfast_billing"]
+
+[tool.setuptools.package-data]
+payfast_billing = ["*.py"]
+
