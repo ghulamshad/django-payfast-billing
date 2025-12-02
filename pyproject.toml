@@ -29,11 +29,10 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
-project-urls = {
-    "Homepage" = "https://zeeshad.com",
-    "Repository" = "https://github.com/ghulamshad/django-payfast-billing",
-    "Issues" = "https://github.com/ghulamshad/django-payfast-billing/issues",
-}
+[project.urls]
+Homepage = "https://zeeshad.com"
+Repository = "https://github.com/ghulamshad/django-payfast-billing"
+Issues = "https://github.com/ghulamshad/django-payfast-billing/issues"
 
 [tool.setuptools]
 packages = ["payfast_billing"]
